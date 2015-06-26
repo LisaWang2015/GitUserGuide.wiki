@@ -1,25 +1,34 @@
-> To link to a (new) page you can just type [Link Title](page-slug). 
+# Git用户指南 # 
 
-### [API列表](api)
-
-### [枚举定义](enum)
-
-### [数据处理](data-report)
-
-### [前后端数据同步](data-sync)
-
-### [ADX审核位定义](adx-audit-status)
-
-### [宏定义](macro)
-
-### [广告模板](ad-template)
-
-### [OPEN-API-SDK使用](open-api-sdk)
-
-### [OPEN-API-Framework使用](open-api-framework)
-
-### [API认证功能](open-api-auth)
-
-### [API文档](api_document)
-
-### [Tos web DB 结构说明](tos-web-db)
+* ## [引言](README.md) ##
+* ## [Git简介](Git简介.md)
+    * ### [Git的诞生](Git的诞生.md)
+    * ### [集中式vs分布式](集中式vs分布式.md)
+* ## [Git安装](Git安装.md) 
+* ## [版本库创建](版本库创建.md)
+* ## [时光机穿梭](时光机穿梭.md)
+	* ### [版本回退](版本回退.md)	
+	* ### [工作区和暂存区](工作区和暂存区.md)	
+	* ### [管理修改](管理修改.md)	
+	* ### [撤销修改](撤销修改.md)	
+	* ### [文件删除](文件删除.md)	
+* ## [远程仓库](远程仓库.md)
+	* ### [添加远程库](添加远程库.md)	
+	* ### [从远程库克隆](从远程库克隆.md)	
+* ## [分支管理](分支管理.md)
+	* ### [创建与合并分支](创建与合并分支.md)	
+	* ### [解决冲突](解决冲突.md)
+	* ### [分支管理策略](分支管理策略.md)	
+	* ### [Bug分支](Bug分支.md)
+	* ### [Feature分支](Feature分支.md)	
+	* ### [多人协作](多人协作.md)
+* ## [标签管理](标签管理.md)
+	* ### [创建标签](创建标签.md)	
+	* ### [操作标签](操作标签.md)
+* ## [GitHub使用](GitHub使用.md)
+* ## [自定义Git](自定义Git.md)
+	* ### [忽略特殊文件](忽略特殊文件.md)	
+	* ### [配置别名](配置别名.md)
+	* ### [Git服务器搭建](Git服务器搭建.md)
+* ## [结束语](结束语.md)
+* ## [附录](Git_Cheat_Sheet.md)
