@@ -1,4 +1,5 @@
-> To link to [*Backward*](Git的诞生)
+> [*Backward*](Git简介)
+>---
 
 # Git的诞生 #
 
