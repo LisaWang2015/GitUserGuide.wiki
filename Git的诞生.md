@@ -1,4 +1,4 @@
-> [*Backward*](Git简介)
+> [*<<< Backward*](Git简介)
 
 
 # Git的诞生 #
