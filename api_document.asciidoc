@@ -7,11 +7,11 @@
 |名称|类型|是否必须|描述|
 |:---|:---|:-------:|:---|
 | _method  | string |Y| API接口名称：tradingos.advertiser.get|
-|_appkey|	string|	Y|	每个应用对应的唯一Key值	|			
-|_sign|	string|	Y|	 签名，签名根据签名算法依赖secretkey和访问url计算获得,参考签名[算法](open-api-auth)	|			
-|_uid|	long|	Y|	本次操作提交所用到的用户ID			|			|
-|_version|	string|	N|	API协议版本，默认为最新版本，可选值:1.0			|	
-|_format|	string|	N|	可选，指定响应格式，默认为json，目前支持格式为json、xml		|
+|_appkey|	string|	Y|	每个应用对应的唯一Key值	|	
+|_sign|	string|	Y|	 签名，签名根据签名算法依赖secretkey和访问url计算获得,参考签名[算法](open-api-auth)	|	
+|_uid|	long|	Y|	本次操作提交所用到的用户ID	|
+|_version|	string|	N|	API协议版本，默认为最新版本，可选值:1.0	|	
+|_format|	string|	N|	可选，指定响应格式，默认为json，目前支持格式为json、xml	|
 
 
 #### 应用级输入参数
