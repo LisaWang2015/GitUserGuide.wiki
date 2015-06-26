@@ -1,5 +1,5 @@
-	[返回](Git简介)
-------
+> To link to [*Backward*](Git的诞生)
+
 # Git的诞生 #
 
 很多人都知道，Linus在1991年创建了开源的Linux，从此，Linux系统不断发展，已经成为最大的服务器系统软件了。
